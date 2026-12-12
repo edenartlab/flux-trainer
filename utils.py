@@ -96,7 +96,7 @@ def run_job(cmd: List[str], config: Dict[str, Any]) -> None:
 def create_sample_prompts(config):
     """
     Create the sample prompts for evaluation.
-    Replace any occurence of "TOK" with the lora_trigger_text from the config.
+    Replace any occurrence of "TOK" with the lora_trigger_text from the config.
     """
     new_text_lines = []
     # load the source prompts:
